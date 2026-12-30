@@ -14,7 +14,9 @@ The mascot and desktop tools can be used without connecting an AI account. Cloud
 [Installation](#getting-started) · [Screenshots](#screenshots) · [Features](#features) · [Privacy](#privacy-and-security) · [User guide](docs/USAGE.md)
 
 ## Screenshots
+### Live desktop demonstration
 
+![Skelly in action](docs/media/skelly-demo.gif)
 <p align="center">
   <img src="docs/media/chat-demo.png" width="650" alt="Skelly chat window displaying a fictional conversation">
 </p>
